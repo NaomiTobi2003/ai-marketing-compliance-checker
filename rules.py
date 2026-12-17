@@ -40,7 +40,7 @@ RULES = [
         "name": "Claim that needs evidence",
         "check": lambda text, channel: has(
             r"\bbest\b|\bno\.? ?1\b|number one|#1\b|\bcheapest\b|\bguaranteed\b|"
-            r"100%|clinically proven|proven to", text),
+            r"100%|clinically proven|proven to|won't be beaten|can't beat|unbeatable|lowest price", text),
         "rule": "CAP Code 3.7 and 3.11",
         "why": "Objective or 'best' claims need documentary evidence, and you must not exaggerate what a product does.",
         "fix": "Keep the evidence on file, or soften the claim (for example 'one of our most popular').",
@@ -48,7 +48,8 @@ RULES = [
     {
         "name": "Paid post not labelled as an ad",
         "check": lambda text, channel: channel == "social" and has(
-            r"use my code|discount code|link in bio|gifted|sponsored|in partnership with|#collab", text)
+            r"use (my )?code|discount code|link in bio|comment \"?link|dm me for|affiliate|"
+            r"commission|gifted|sponsored|in partnership with|#collab", text)
             and not has(r"#ad\b|\bad\s*[:|]|\badvert\b", text),
         "rule": "CAP Code Section 2",
         "why": "Marketing must be obviously identifiable as marketing, including influencer and affiliate posts.",
@@ -64,7 +65,7 @@ RULES = [
     {
         "name": "Consent assumed, not given",
         "check": lambda text, channel: has(
-            r"you agree to receive|we('| wi)ll add you to|automatically (subscribed|signed up)|"
+            r"you agree to receive|we('| wi)ll add you to|automatically (be )?(subscribed|signed up|added)|"
             r"by (signing up|registering|entering).{0,40}marketing", text),
         "rule": "UK GDPR Article 7; PECR regulation 22",
         "why": "Consent to marketing must be a clear, separate opt-in, not bundled into signing up.",
