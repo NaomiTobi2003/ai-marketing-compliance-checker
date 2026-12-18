@@ -18,7 +18,7 @@ RULES = [
         "check": lambda text, channel: has(
             r"only (today|tonight)|today only|ends (tonight|soon|in)|last chance|"
             r"limited time|hurry|only \d+ left|while stocks last|selling fast", text),
-        "rule": "CAP Code 3.30",
+        "rule": "CAP Code 3.31",
         "why": "You must not falsely say an offer is only available for a limited time to rush people.",
         "fix": "Only use this if the deadline or stock limit is real, and be ready to prove it.",
     },

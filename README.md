@@ -14,7 +14,7 @@ Built by Naomi Ogunniran as part of my work on growth marketing that turns custo
 
 | Check | Rule |
 |---|---|
-| False urgency ("ends tonight", "only 3 left") | CAP Code 3.30 |
+| False urgency ("ends tonight", "only 3 left") | CAP Code 3.31 |
 | "Free" claims | CAP Code 3.23 and 3.24 |
 | Prices shown without VAT | CAP Code 3.18 |
 | "Best", "No.1", "guaranteed" and similar claims | CAP Code 3.7 and 3.11 |
@@ -46,7 +46,7 @@ python checker.py ad "Book a table for Friday. Mains from £12, including VAT."
 
 ```
 RULE CHECKS
-  FLAG: Urgency or limited-time claim (CAP Code 3.30)
+  FLAG: Urgency or limited-time claim (CAP Code 3.31)
   FLAG: 'Free' claim (CAP Code 3.23 and 3.24)
   FLAG: Claim that needs evidence (CAP Code 3.7 and 3.11)
   FLAG: Marketing email with no unsubscribe option (PECR regulations 22 and 23)
